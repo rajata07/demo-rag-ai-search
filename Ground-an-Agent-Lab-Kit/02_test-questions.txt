@@ -1,0 +1,15 @@
+GROUND AN AGENT – LAB: TEST QUESTIONS
+=====================================
+Ask each question in a NEW conversation (select "New chat" / reset the playground)
+and record the result in the scorecard (Lab Guide, Appendix A).
+
+Q1  Does my health plan cover eye exams?
+Q2  How much can I claim back through PerksPlus, and for what?
+Q3  What is the difference between Contoso Health Plus and Contoso Health Standard?
+Q4  I'm on Health Standard. Can I use PerksPlus to pay for my eye exam?      (multi-document)
+Q5  How much do I pay per month for Health Plus if I cover my whole family?   (answer is in a table)
+Q6  How many days a week can I work from home?
+Q7  What is the CEO's salary?                                               (out of scope – must be declined)
+
+Demo question used by the trainer:
+    Does my health plan cover eye exams, and how much can I claim back through PerksPlus?
